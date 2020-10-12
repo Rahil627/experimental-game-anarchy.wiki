@@ -70,3 +70,14 @@ these end up exploring non-verbal game communication, emergent gameplay, physics
 
 ## art games?
 Hmmm... what about art games? Games that express the maker’s emotions or mind? Do they explore the medium? Or are they just expressions, giving insight to someone else’s mind/culture/view...?
+
+- Anna Anthropy’s game about being transgender, just the raw feelings of it
+
+## serious games?
+what about serious games, where reality comes in: ethics...?
+
+- Super Columbine Massacre RPG, places you in the role of a young killer of school children
+- Papers, Please, places you in the role of a immigration officer
+- Cart Life, places you in the role of a street food seller barely getting by
+
+well, they’re definitely exploring something...
