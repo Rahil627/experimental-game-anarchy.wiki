@@ -57,11 +57,12 @@ these games probably have the largest exploration space, especially when the scr
 ## video games
 these end up exploring non-verbal game communication, emergent gameplay, physics, and more things in the mind, rather the body.
 - ?, ?, Jason Rohrer, Passage, an extremely bare yet simple example of a good game design, and proof that that’s all you need, even to evoke emotion
+- ?, ?, Jason Rohrer, Gravitation, an extremely bare example of expressing through game mechanics
 - ?, ?, Jason Rohrer, Between, anonymous multi-player interactions, non-verbal multi-player communication, later mastered by Journey
 - ?, ?, I Wish I Were The Moon, Daniel Benmergui, emergent gameplay
 - ?, ?, Proteus, ?, a bare example of creating a contemplative experience
 - 2004, 2008, Jonathan Blow, Braid, time
-- ?, ?, Rod Humble, The Marriage, an even more bare example that mere gameplay mechanics can express / evoke emotions
+- ?, ?, Rod Humble, The Marriage, an even more bare example of expressing through game mechanics
 - ?, ?, Storyteller, Daniel Benmergui, emergent gameplay
 - 2009, ?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
 - 2009, 2016, Jonathan Blow, The Witness, tacit communication
@@ -81,4 +82,4 @@ what about serious games, where reality comes in: ethics...?
 - Papers, Please, places you in the role of a immigration officer
 - Cart Life, places you in the role of a street food seller barely getting by
 
-well, they’re definitely exploring something...
+well, they’re definitely exploring something... anyway, it’s a suprisingly good use of the game medium: to put you into the role of another
