@@ -33,7 +33,7 @@ But... meh. Institutions are lame. Let’s try to stick to things like tradition
 
 # a list of experimental games
 comma-separated  
-year began-year published, creator(s), title...
+year began making, year published, creator(s), title, what it explores
 
 ## play-ground games: games that don’t use much technology
 0, everyone, the floor is lava, :)
@@ -43,7 +43,10 @@ year began-year published, creator(s), title...
 20XX, Babycastles & friends, oh too many games made with custom input devices / sensors
 
 ## video games
-2004-2008, Jonathan Blow, Braid
-200X-?, Storyteller, Daniel Benmergui
-2009-?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 
-2009-2016, Jonathan Blow, The Witness
+?, ?, Jason Rohrer, Passage, game mechanics
+?, ?, Jason Rohrer, Between, non-verbal multi-player communication
+2004, 2008, Jonathan Blow, Braid, time
+?, ?, Storyteller, Daniel Benmergui, emergent gameplay
+2009, ?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
+2009, 2016, Jonathan Blow, The Witness, tacit communication
+? ,2020, Julián Palacios, Promesa, memories
