@@ -3,19 +3,28 @@
 
 # a list of experimental places, spaces, and people
 communities, communal places, communal spaces, garages, living rooms, bed-rooms, institutions, and wherever else people are likely experimenting  
+ordered from grassroots to institutionalized
 comma-separted  
 title, area
 - *, streets all over the world
 - *, children’s play-grounds all over the world
 - *, cities all over the world
 - **Babycastles**, NYC
+- MADE?, Oakland
 - **Eyebeam**, NYC
 - Parson’s D&T, NYC
 - NYU ITP, NYC
 - NYU Game Center, NYC
-- MADE?, Oakland
 - creator’s project?
-- gray area? :/
+- gray area? :/]
+
+Some museums and art festivals may have exhibited some, especially those that merge technology with art.
+
+- New Museum, NYC
+- Exploratorium, SF
+- NTT IC, Tokyo
+
+But... meh. Institutions are lame. Let’s try to stick to things like traditional kite fighting!
 
 
 # a list of experimental games
