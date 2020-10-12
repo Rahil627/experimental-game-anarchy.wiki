@@ -38,10 +38,10 @@ year began making, year published, creator(s), title, what it explores
 ## play-ground games: games that don’t use much technology
 imo, these are the most imaginative, fun, and meaningful. They’re just experiences.
 
--, -, the floor is lava and variants of it, :)
--, -, tag and variants of it
--, -, manhunt and other survival neighborhood games
--, -, cops ‘n robbers and other team-based neighborhood games
+- -, -, the floor is lava and variants of it, :)
+- -, -, tag and variants of it
+- -, -, manhunt and other survival neighborhood games
+- -, -, cops ‘n robbers and other team-based neighborhood games
 
 ## games that use digital technology (“new media”)
 these games probably have the largest exploration space, especially when the screen output is taken away, merely adding a few devices on top of playground games. Anything is possible here. These games can use way more of the body and human senses than video games do.
@@ -51,10 +51,10 @@ these games probably have the largest exploration space, especially when the scr
 
 ## video games
 these end up exploring non-verbal game communication, emergent gameplay, physics, and more things in the mind, rather the body.
-?, ?, Jason Rohrer, Passage, a very simple example of a good game design
-?, ?, Jason Rohrer, Between, non-verbal multi-player communication
-2004, 2008, Jonathan Blow, Braid, time
-?, ?, Storyteller, Daniel Benmergui, emergent gameplay
-2009, ?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
-2009, 2016, Jonathan Blow, The Witness, tacit communication
-? ,2020, Julián Palacios, Promesa, memories
+- ?, ?, Jason Rohrer, Passage, a very simple example of a good game design
+- ?, ?, Jason Rohrer, Between, non-verbal multi-player communication
+- 2004, 2008, Jonathan Blow, Braid, time
+- ?, ?, Storyteller, Daniel Benmergui, emergent gameplay
+- 2009, ?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
+- 2009, 2016, Jonathan Blow, The Witness, tacit communication
+- ? ,2020, Julián Palacios, Promesa, memories
