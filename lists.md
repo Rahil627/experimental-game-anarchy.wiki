@@ -15,6 +15,7 @@ title, area
 - NYU Game Center, NYC
 - MADE?, Oakland
 - creator’s project?
+- gray area? :/
 
 
 # a list of experimental games
@@ -26,4 +27,4 @@ year, creator(s), title...
 ## games that use digital technology (“new media”)
 
 ## video games
-2009-?, Marc ten Bosch, Miegakure [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 
+2009-?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 
