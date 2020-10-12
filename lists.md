@@ -10,6 +10,7 @@ title, area
 - *, children’s play-grounds all over the world
 - *, cities all over the world
 - **Babycastles**, NYC
+- Venus Patrol, Brandon Boyer
 - MADE?, Oakland
 - **Eyebeam**, NYC
 - Parson’s D&T, NYC
