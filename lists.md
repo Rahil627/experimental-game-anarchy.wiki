@@ -1,16 +1,20 @@
-# a list of experimental places
+# a list of lists of experimental games
+[games funded by Indie Fund](https://en.m.wikipedia.org/wiki/Indie_Fund), created by the people from Experimental Gameplay Workshop/Project, this fund funds some experimental video game game-makers
+
+# a list of experimental places, spaces, and people
 communities, communal places, communal spaces, garages, living rooms, bed-rooms, institutions, and wherever else people are likely experimenting  
 comma-separted  
 title, area
-
-*, streets all over the world
-*, children’s play-grounds all over the world
-*, cities all over the world
-Babycastles, NYC
-Eyebeam, NYC
-Parson’s D&T, NYC
-NYU ITP, NYC
-NYU Game Center, NYC
+- *, streets all over the world
+- *, children’s play-grounds all over the world
+- *, cities all over the world
+- **Babycastles**, NYC
+- **Eyebeam**, NYC
+- Parson’s D&T, NYC
+- NYU ITP, NYC
+- NYU Game Center, NYC
+- MADE?, Oakland
+- creator’s project?
 
 
 # a list of experimental games
