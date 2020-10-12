@@ -19,10 +19,11 @@ title, area
 
 # a list of experimental games
 comma-separated  
-title, author, year, ...
+year, creator(s), title...
 
 ## play-ground games?
 
 ## games that use digital technology (“new media”)
 
 ## video games
+2009-?, Marc ten Bosch, Miegakure [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 
