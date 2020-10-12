@@ -40,7 +40,7 @@ comma-separated
 year began making, year published, creator(s), title, what it explores
 
 ## play-ground games: games that don’t use much technology
-imo, these are the most imaginative, fun, and meaningful. They’re just experiences.
+imo, these are the most imaginative, creative (emergent gameplay), fun, and memorable. They’re just experiences.
 
 * -, -, the floor is lava and variants of it, :)
 * -, -, tag and variants of it
