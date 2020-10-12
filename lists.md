@@ -38,10 +38,10 @@ year began making, year published, creator(s), title, what it explores
 ## play-ground games: games that don’t use much technology
 imo, these are the most imaginative, fun, and meaningful. They’re just experiences.
 
-- -, -, the floor is lava and variants of it, :)
-- -, -, tag and variants of it
-- -, -, manhunt and other survival neighborhood games
-- -, -, cops ‘n robbers and other team-based neighborhood games
+* -, -, the floor is lava and variants of it, :)
+* -, -, tag and variants of it
+* -, -, manhunt and other survival neighborhood games
+* -, -, cops ‘n robbers and other team-based neighborhood games
 
 ## games that use digital technology (“new media”)
 these games probably have the largest exploration space, especially when the screen output is taken away, merely adding a few devices on top of playground games. Anything is possible here. These games can use way more of the body and human senses than video games do.
