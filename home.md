@@ -1,4 +1,4 @@
-Welcome to the experimental-game-anarchy wiki!
+Yo.
 
 Experimental Game Anarchy is a place for people who are interested in the exploration of the game medium. I will simply provide a digital hang out space (todo: discord) and a knowledge-base (currently, this wiki!), starting with [simple lists of games](lists). The rest is up to self-organization: anarchy!
 
