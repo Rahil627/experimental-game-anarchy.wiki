@@ -66,6 +66,7 @@ these end up exploring non-verbal game communication, emergent gameplay, physics
 - 2009, ?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
 - 2009, 2016, Jonathan Blow, The Witness, tacit communication
 - ?, ?, Nina Freeman, Cibele, a lot
+- ?, ?, Jason Robergs, Gorogoa, i’ve got a thing for comic-book like mediums: of how the mind makes sense of a series of images...
 - ?, 2020, Julián Palacios, Promesa, memories
 
 ## art games?
