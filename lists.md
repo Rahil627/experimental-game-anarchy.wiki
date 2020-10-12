@@ -38,8 +38,10 @@ year began-year published, creator(s), title...
 
 ## games that use digital technology (“new media”)
 20XX, Babycastles & friends, all of the games at the BabyCastles Summit exhibition at the Museum of Art and Design
+20XX, Babycastles & friends, oh too many games made with custom input devices / sensors
 
 ## video games
 2004-2008, Jonathan Blow, Braid
+200X-?, Storyteller, Daniel Benmergui
 2009-?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 
 2009-2016, Jonathan Blow, The Witness
