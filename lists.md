@@ -1,5 +1,6 @@
 # a list of lists of experimental games
 try to order by most experimental (and still quality!) to least
+  - [list of art games on Wikipedia](https://en.m.wikipedia.org/wiki/List_of_art_games), that’s right, leave it to the Wikipedia editors! Obviously, there’s no quality assurance here.
   - [kill screen](https://killscreen.com/), this magazine used to be quite good, not sure how it’s been since it was bought out by Pitchfork
   - [games funded by Indie Fund](https://en.m.wikipedia.org/wiki/Indie_Fund), created by the people from Experimental Gameplay Workshop/Project, this fund funds some experimental video game game-makers
   - [IGF Nuovo award](https://en.m.wikipedia.org/wiki/Independent_Games_Festival#Nuovo_(Innovation)_Award_(%245,000)), IGF is pretty lame, but meh... the wiki only contains the winners, the nominations might be worth looking into.
