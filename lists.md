@@ -46,8 +46,8 @@ imo, these are the most imaginative, fun, and meaningful. They’re just experie
 ## games that use digital technology (“new media”)
 these games probably have the largest exploration space, especially when the screen output is taken away, merely adding a few devices on top of playground games. Anything is possible here. These games can use way more of the body and human senses than video games do.
 
-20XX, Babycastles & friends, all of the games at the BabyCastles Summit exhibition at the Museum of Art and Design
-20XX, Babycastles & friends, oh too many games made with custom input devices / sensors
+- 20XX, Babycastles & friends, all of the games at the BabyCastles Summit exhibition at the Museum of Art and Design
+- 20XX, Babycastles & friends, oh too many games made with custom input devices / sensors
 
 ## video games
 these end up exploring non-verbal game communication, emergent gameplay, physics, and more things in the mind, rather the body.
