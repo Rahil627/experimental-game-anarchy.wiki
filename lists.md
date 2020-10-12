@@ -1,4 +1,5 @@
-# a list of experimental places, communities, hub, hangout spots, institutions, etc. where people are likely experimenting
+# a list of experimental places
+communities, communal places, communal spaces, garages, living rooms, bed-rooms, institutions, and wherever else people are likely experimenting  
 comma-separted  
 title, area
 
@@ -9,6 +10,7 @@ Babycastles, NYC
 Eyebeam, NYC
 Parson’s D&T, NYC
 NYU ITP, NYC
+NYU Game Center, NYC
 
 
 # a list of experimental games
