@@ -29,11 +29,14 @@ But... meh. Institutions are lame. Let’s try to stick to things like tradition
 
 # a list of experimental games
 comma-separated  
-year, creator(s), title...
+year began-year published, creator(s), title...
 
-## play-ground games?
+## play-ground games: games that don’t use much technology
+0, everyone, the floor is lava, :)
 
 ## games that use digital technology (“new media”)
 
 ## video games
+2004-2008, Jonathan Blow, Braid
 2009-?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 
+2009-2016, Jonathan Blow, The Witness
