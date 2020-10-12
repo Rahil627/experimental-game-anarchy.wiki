@@ -1,6 +1,6 @@
 # a list of lists of experimental games
-[kill screen](https://killscreen.com/), this magazine used to be quite good, not sure how it’s been since it was bought out by Pitchfork
-[games funded by Indie Fund](https://en.m.wikipedia.org/wiki/Indie_Fund), created by the people from Experimental Gameplay Workshop/Project, this fund funds some experimental video game game-makers
+  - [kill screen](https://killscreen.com/), this magazine used to be quite good, not sure how it’s been since it was bought out by Pitchfork
+  - [games funded by Indie Fund](https://en.m.wikipedia.org/wiki/Indie_Fund), created by the people from Experimental Gameplay Workshop/Project, this fund funds some experimental video game game-makers
 
 # a list of experimental places, spaces, and people
 communities, communal places, communal spaces, garages, living rooms, bed-rooms, institutions, and wherever else people are likely experimenting  
