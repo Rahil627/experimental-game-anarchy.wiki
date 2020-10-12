@@ -51,10 +51,14 @@ these games probably have the largest exploration space, especially when the scr
 
 ## video games
 these end up exploring non-verbal game communication, emergent gameplay, physics, and more things in the mind, rather the body.
-- ?, ?, Jason Rohrer, Passage, a very simple example of a good game design
-- ?, ?, Jason Rohrer, Between, non-verbal multi-player communication
+- ?, ?, Jason Rohrer, Passage, an extremely bare yet simple example of a good game design, and proof that that’s all you need
+- ?, ?, Jason Rohrer, Between, anonymous multi-player interactions, non-verbal multi-player communication, later mastered by Journey
+- ?, ?, I Wish I Were The Moon, Daniel Benmergui, emergent gameplay
 - 2004, 2008, Jonathan Blow, Braid, time
 - ?, ?, Storyteller, Daniel Benmergui, emergent gameplay
 - 2009, ?, Marc ten Bosch, Miegakure, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
 - 2009, 2016, Jonathan Blow, The Witness, tacit communication
 - ? ,2020, Julián Palacios, Promesa, memories
+
+## art games?
+Hmmm... what about art games? Games that express the maker’s emotions or mind? Do they explore the medium? Or are they just expressions, giving insight to someone else’s mind/culture/view...?
