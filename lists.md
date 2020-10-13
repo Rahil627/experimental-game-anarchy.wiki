@@ -46,6 +46,8 @@ imo, these are the most imaginative, creative (emergent gameplay), fun, and memo
 * -, -, tag and variants of it
 * -, -, manhunt and other survival neighborhood games
 * -, -, cops ‘n robbers and other team-based neighborhood games
+* -, -, games by that one Copenhagen crew?
+* -, -, games by Kaho Abe?
 
 ## games that use digital technology (“new media”)
 these games probably have the largest exploration space, especially when the screen output is taken away, merely adding a few devices on top of playground games. Anything is possible here. These games can use way more of the body and human senses than video games do.
