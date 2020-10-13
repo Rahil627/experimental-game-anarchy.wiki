@@ -1,4 +1,4 @@
-[awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list on GitHub
+[awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list of creative coding tools, found on GitHub
 
 for the core framework, i’d say:
 - Hashlink, Haxe/now can compile down to C!, contains SDL as an option
