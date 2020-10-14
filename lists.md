@@ -1,3 +1,8 @@
+# what should belong to the list? / What is an experimental game?
+Anything that most people would consider it as _experimental_? I don’t know... It’s a flexible category. There’s no need to categorize either, let intuition guide the list.
+
+Should incomplete games, and game prototypes be listed? YES. Every step toward some strange direction counts.
+
 # a list of lists of experimental games
 try to order by most experimental (and still quality!) to least
   - [kill screen](https://killscreen.com/), this magazine used to be quite good, not sure how it’s been since it was bought out by Pitchfork
@@ -13,8 +18,8 @@ title, area
 - *, streets all over the world
 - *, children’s play-grounds all over the world
 - *, cities all over the world
-- **Babycastles**, NYC
-- Venus Patrol, Brandon Boyer
+- **Babycastles**, NYC, [https://www.babycastles.com/exhibitions](their web-site contains an excellently maintained list of exhibitions since 2016), listing all of the games their maker’s names. Can ask for access to past exhibitions.
+- Venus Patrol
 - MADE?, Oakland
 - **Eyebeam**, NYC
 - Parson’s D&T, NYC
@@ -23,7 +28,12 @@ title, area
 - creator’s project?
 - gray area? :/]
 
-Some museums and art festivals may have exhibited some, especially those that merge technology with art.
+Some game art festivals may have exhibited some. A sort of game jam for certain alt-games, especially nice for non-video-game-makers (:todo need a word for this)
+
+- come out ‘n play, NYC?, play-ground games
+- games for change, serious games
+
+Some museums may have exhibited some, especially those that merge technology with art.
 
 - New Museum, NYC
 - Exploratorium, SF
