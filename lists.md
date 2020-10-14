@@ -37,6 +37,12 @@ But... meh. Institutions are lame. Let’s try to stick to things like tradition
 
 As for video games... maybe there’s someone that goes through playing the massive amount of game jam games being created, curating them?
 
+- various game jam sites (itch.io, ludum dare...)
+
+This project shares certain values with:
+- Experimental Gameplay Project, the site seems to have disappeared :(
+- Experimental Gameplay Workshop
+
 Unfortunately, for non-video games, much of it goes undocumented. I’m always curious of what games other human cultures grow up with, and somehow naturally play as children...
 
 # other list of lists of experimental games
