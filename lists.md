@@ -5,7 +5,7 @@ try to order by most experimental (and still quality!) to least
   - [games funded by Indie Fund](https://en.m.wikipedia.org/wiki/Indie_Fund), created by the people from Experimental Gameplay Workshop/Project, this fund funds some experimental video game game-makers
   - [IGF Nuovo award](https://en.m.wikipedia.org/wiki/Independent_Games_Festival#Nuovo_(Innovation)_Award_(%245,000)), IGF is pretty lame, but meh... the wiki only contains the winners. The other nominated games and even honorable mentions are likely good spots for good ideas.
 
-# a list of experimental places, spaces, and people
+# a list of experimental game organizations (places, spaces, and people)
 communities, communal places, communal spaces, garages, living rooms, bed-rooms, institutions, and wherever else people are likely experimenting  
 ordered from grassroots to institutionalized
 comma-separted  
