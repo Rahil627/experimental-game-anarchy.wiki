@@ -96,7 +96,9 @@ Hmmm... what about art games? Games that express the maker’s emotions or mind?
 - games made by people of a certain gender, expressing how it feels to be that gender, Anna Anthropy for transgender
 
 ## serious games?
-what about serious games, where reality comes in: ethics? Are they considered experimental? Are the ways they express themselves exploring the game medium? 
+what about serious games, where reality comes in: ethics? Are they considered experimental? Are the ways they express themselves exploring the game medium?
+
+No. They aren’t experimental. Not in the sense of exploring the game medium. Neither of the following games explore the game medium... Then what do they explore? They just cconvey a very different artistic expression.
 
 [todo: Hmmm... I’m starting to think experimental isn’t the right word for this project... I definitely want to include art games and serious games. They’re both very very important, because ethics is the most important thing in the world.]
 
