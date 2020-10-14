@@ -53,6 +53,11 @@ try to order by most experimental (and still quality!) to least
 comma-separated  
 title, creator(s), what it explores, other comments
 
+other possible data fields:  
+- the genre (data field) is used to separate categories
+- link to wiki (if not, link to game or link to personal web-site)
+- location / game scene concepted in
+
 ## play-ground games: games that don’t use much technology
 imo, these are the most imaginative, creative (emergent gameplay), fun, and memorable. They’re just experiences.
 
