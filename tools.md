@@ -1,7 +1,17 @@
 for a list of more standard game-making tools see the list of tools on The Way of Fighting Games [todo: link].
 
+# sources
 [awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list of creative coding tools, found on GitHub  
 creative applications site?
+
+# creative tools
+[todo] go through that awesome list. but just skimming through that list, i’m just afraid that most creative libraries seem to be made to target the web, often html5’s canvas (as opposed to WebGL) too. Hmm. Perhaps this is because most of the “creative” people are web graphics designers? :/ To me it just doesn’t make sense.
+- Processing / p5.js / etc.
+- * even in the case of Processing, I’d be afraid of it’s limits. Can it really be used to make even a small game? A small game being an SNES game, not a shit mobile game-like activity...
+- [todo: go through that list]
+
+...i’m not sure of the capability of these libraries. Is p5 supposed to be a mere visual tool or a full framework? Most of the “creative” tools just seem to be visual sketching tools. i’d personally stick to C/C++ based stuff to ensure connecting to C/C++ libraries and for cross-platoform capability.
+
 
 # core frameworks
 ## old
@@ -30,16 +40,6 @@ Otherwise... you know... you could just start with the core.. i mean... they use
 - SDL
 - SFML
 - ...?
-
-# creative tools
-see that awesome list for extra stuff. i’m just afraid that many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.)  
-- Processing / p5.js / etc.
-- [todo: go through list]
-
-that sorta sucks...
-
-i’m not sure of the capability of these libraries. Is p5 supposed to be a mere visual tool or a full framework? Most of the “creative” tools just seem to be visual sketching tools. i’d personally stick to C/C++ based stuff to ensure connecting to C/C++ libraries and for cross-platoform capability.
-
 - - -
 
 games from scratch discord
