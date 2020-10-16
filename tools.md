@@ -9,7 +9,6 @@ as any indian will tell you
 old core creative frameworks from the late 2000s, i’d say:
 - OpenFrameworks, C/C++, more friendly toward beginners
 - Cinder, C/C++, less friendly experts
-- LibGDX, Java with C/C++, for the Java/JVM world, maybe nicer with Kotlin now?, provides a 2D scene graph for 2D game-making, but that’s really it for game specific features
 
 ## high-level, high-power
 the choice is really up to the maker’s preference for language, and it’s libraries and community. Lua has the deepest history with game making. Haxe also has a long history with game making. C# is the standard modern general language, but now with MonoGame and Unity it caught up quickly. Java... uh... ... ??? What?
@@ -20,6 +19,7 @@ Speed is too difficult to compare. I generally think: C > C++ > Lua > Haxe/HashL
 - (some minimal framework?), Lua, probably still the lightest and fastest scripting language
 - MonoGame, Mono, maybe uses CppSharp library to glue SDL (C/C++) code?
 - Hashlink, Haxe, compiles to C, contains SDL as an optional library
+- LibGDX, Java with C/C++, for the Java/JVM world, maybe nicer with Kotlin now?, provides a 2D scene graph for 2D game-making, but that’s really it for game specific features
 - Kha, Haxe, this one never seemed to catch on...
 
 ## high and higher!
