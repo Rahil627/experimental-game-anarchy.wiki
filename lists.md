@@ -53,9 +53,9 @@ likely of lesser experimentation than the things found in art communities, but, 
 try to order by most experimental (and still quality!) to least
 
   - [kill screen](https://killscreen.com/), this source used to be quite good, not sure how it’s been since it was bought out by Pitchfork
-  - [list of art video games on Wikipedia](https://en.m.wikipedia.org/wiki/List_of_art_games), that’s right, leave it to the Wikipedia editors! Obviously, there’s no quality assurance here. There’s about 200 references which likely contain places to find pop art games. It’s also good to have this list to be an absolutely contrast to. We know that these games are just somehow institutionalized, yet un-documented go the tons of art games made by tons of people—just like us!!—since it was first ever possible.
-  - [games funded by Indie Fund](https://en.m.wikipedia.org/wiki/Indie_Fund), created by the people from Experimental Gameplay Workshop/Project, this fund funds some experimental video game game-makers
-  - [IGF Nuovo award](https://en.m.wikipedia.org/wiki/Independent_Games_Festival#Nuovo_(Innovation)_Award_(%245,000)), IGF is pretty lame, but meh... the wiki only contains the winners. The other nominated games and even honorable mentions are likely good spots for good ideas.
+  - [list of art video games on Wikipedia](https://en.m.wikipedia.org/wiki/List_of_art_games), that’s right, leave it to the Wikipedia editors! It’s good to have this list to be an absolutely contrast to. We know that these games are just somehow institutionalized, yet un-documented go the tons of art games made by tons of people—just like us!!—since it was first ever possible.
+  - [games funded by Indie Fund](https://en.m.wikipedia.org/wiki/Indie_Fund), created by the people from Experimental Gameplay Workshop/Project, this fund funds games with new game-mechanics
+  - [IGF Nuovo award](https://en.m.wikipedia.org/wiki/Independent_Games_Festival#Nuovo_(Innovation)_Award_(%245,000)), IGF is pretty fucking lame, but... meh. the wiki only contains the winners. The other nominated games and even honorable mentions are probably decent places to check for games with new game mechanics.
 
 # a list of experimental games
 comma-separated  
@@ -84,14 +84,15 @@ these games probably have the largest exploration space, especially when the sta
 - ?, ?, ?, Bounden, dancing :), I’ve still got this on my phone!
 
 ## video games
-these end up exploring non-verbal game communication, emergent gameplay, physics, and more things in the mind, rather the body. This list very much can contain the institutionally canonized pop art games listed by Wikipedia, which is exactly reflects the public’s perception of art games. Hopefully though, it’ll get drowned out by the rest of the experimental video games that have gone without much needed love.
 
-- Jason Rohrer, Passage, an extremely bare yet simple example of a good game design, and proof that that’s all you need, even to evoke emotion
-- Jason Rohrer, Gravitation, an extremely bare example of expressing through game mechanics
+### experimental games (not really artistic as individual expression is completely repressed)
+these usually end up exploring non-verbal game communication, emergent gameplay, physics, and more things in the mind, rather the body. It explores *ways to play*. This list very much can contain the institutionally canonized pop art games listed by Wikipedia, which is exactly reflects the public’s perception of art games. Hopefully though, it’ll get drowned out by the rest of the experimental video games that have gone without much needed love.
+
+- Jason Rohrer, Passage | Gravitation, an extremely bare yet simple example of expressing through game mechanics, and proof that that’s all you need, even to evoke emotion
 - Jason Rohrer, Between, anonymous multi-player interactions, non-verbal multi-player communication, later mastered by Journey
 - Proteus, ?, a bare example of creating a contemplative experience
 - Jonathan Blow, Braid, 2004-2008, time
-- Rod Humble, The Marriage, ana even more bare game prototype of expressing through game mechanics
+- Rod Humble, The Marriage, an even more bare game prototype of expressing through game mechanics
 - Storyteller | I Wish I Were The Moon, Daniel Benmergui, emergent gameplay
 - Marc ten Bosch, Miegakure, 2009-?, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
 - Jonathan Blow, The Witness, 2009-2016, tacit communication
@@ -109,7 +110,7 @@ Hmmm... what about art games? Games that express the maker’s emotions or mind?
 ## serious games?
 what about serious games, where reality comes in: ethics? Are they considered experimental? Are the ways they express themselves exploring the game medium?
 
-No. They aren’t experimental. Not in the sense of exploring the game medium. Neither of the following games explore the game medium... Then what do they explore? They just cconvey a very different artistic expression.
+No. They aren’t experimental. Not in the sense of exploring the game medium. Neither of the following games explore the game medium... Then what do they explore? They just convey a very different artistic expression.
 
 [todo: Hmmm... I’m starting to think experimental isn’t the right word for this project... I definitely want to include art games and serious games. They’re both very very important, because ethics is the most important thing in the world.]
 
