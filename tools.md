@@ -1,6 +1,7 @@
 for a list of more standard game-making tools see the list of tools on The Way of Fighting Games [todo: link].
 
-[awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list of creative coding tools, found on GitHub
+[awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list of creative coding tools, found on GitHub  
+creative applications site?
 
 ### old but gold
 as any indian will tell you
