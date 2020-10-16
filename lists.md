@@ -22,10 +22,12 @@ title, area
 - gray area? :/]
 - are there any zines?
 
-Some game art festivals may have exhibited some. A sort of game jam for certain alt-games, especially nice for non-video-game-makers (:todo need a word for this)
+Some game art festivals may have exhibited some. A sort of game jam for certain alt-games, especially nice for non-video-game-makers (:todo need a word for this).
 
 - come out ‘n play, NYC?, play-ground games
 - games for change, serious games
+
+Unfortunately, they are often plagued by institutionalization. It’s better to wander around some playful neighborhoods for some real street games.
 
 Some museums may have exhibited some, especially those that merge technology with art.
 
@@ -33,17 +35,17 @@ Some museums may have exhibited some, especially those that merge technology wit
 - Exploratorium, SF
 - NTT IC, Tokyo
 
-But... meh. Institutions are lame. Let’s try to stick to things like traditional kite fighting!
+But... meh. Those are all absolutely institutionalized. Let’s try to stick to things like traditional kite fighting! :)
 
 As for video games... maybe there’s someone that goes through playing the massive amount of game jam games being created, curating them?
 
 - various game jam sites (itch.io, ludum dare...)
 
 This project shares certain values with:
-- Experimental Gameplay Project, the site seems to have disappeared :(
+- Experimental Gameplay Project, the site seems to have disappeared, nooooooo my first ever video game prototypes were there!!! :( :( :(
 - Experimental Gameplay Workshop
 
-Unfortunately, for non-video games, much of it goes undocumented. I’m always curious of what games other human cultures grow up with, and somehow naturally play as children...
+Unfortunately, for non-video games, much of it goes undocumented. I’m always curious of what games other human cultures grow up with, and somehow naturally play as children... What do the children of Ghana play? Thailand has a pretty awesome kick-volley-ball game. India has ka-buh-dee ka-buh-dee ka-buh-dee!, lol.
 
 # other list of lists of experimental games
 likely of lesser experimentation than the things found in art communities, but, some are at-least curated (media / magazines)
@@ -99,7 +101,7 @@ these end up exploring non-verbal game communication, emergent gameplay, physics
 
 ## art games?
 Hmmm... what about art games? Games that express the maker’s emotions or mind? Do they explore the medium? Or are they just expressions, giving insight to someone else’s mind/culture/view...? Is the way they make the player feel emotional experimental? Or is it merely standard video game input, output (graphics, sounds)?
-- games made by people of a certain race, expressing how it feels to be that race, some of the cultural-focused exhibitions organized by Babycastles deeply overlap with race
+- games made by people of a certain race, expressing how it feels to be that race, some of the cultural-focused exhibitions organized by Babycastles deeply overlap with race: [year of the pig](https://www.babycastles.com/master-calendar/year-of-the-pig)
 - games made by people of a certain culture, expressing how it feels to have that culture, some of the cultural-focused exhibitions organized by Babycastles contained artists whom live in their native land
 - games made by people of a certain race or culture (including religion), expressing how it feels to _be_ / live within a different culture, some of the cultural-focused exhibitions organized by Babycastles contained american-asians and american muslims
 - games made by people of a certain gender, expressing how it feels to be that gender, Anna Anthropy for transgender
