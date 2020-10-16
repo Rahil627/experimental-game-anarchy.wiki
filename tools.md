@@ -35,6 +35,7 @@ Otherwise... you know... you could just start with the core.. i mean... they use
 # additional creative tools
 see that awesome list for extra stuff. i’m just afraid that many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.)  
 - Processing / p5.js / etc.
+- [todo: go through list]
 
 that sorta sucks...
 
