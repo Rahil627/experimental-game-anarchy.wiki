@@ -90,9 +90,9 @@ these end up exploring non-verbal game communication, emergent gameplay, physics
 - Proteus, ?, a bare example of creating a contemplative experience
 - Jonathan Blow, Braid, 2004-2008, time
 - Rod Humble, The Marriage, ana even more bare game prototype of expressing through game mechanics
-- Storyteller / I Wish I Were The Moon, Daniel Benmergui, emergent gameplay
+- Storyteller | I Wish I Were The Moon, Daniel Benmergui, emergent gameplay
 - Marc ten Bosch, Miegakure, 2009-?, [wiki](https://en.m.wikipedia.org/wiki/Miegakure), 4th dimension
-- Jonathan Blow, The Witness, 2009-2016 tacit communication
+- Jonathan Blow, The Witness, 2009-2016, tacit communication
 - Cibele, Nina Freeman, a lot
 - Gorogoa, Jason Robergs, i’ve got a thing for comic-book like mediums: of how the mind makes sense of a series of images...
 - Promesa, Julián Palacios, 2020 memories
