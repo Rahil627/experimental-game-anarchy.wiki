@@ -1,9 +1,15 @@
+for a list of more standard game-making tools see the list of tools [todo: link] on The Way of Fighting Games.
+
 [awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list of creative coding tools, found on GitHub
 
-for the core framework, i’d say:
+for the old core creative frameworks from the 2000s, i’d say:
 - OpenFrameworks, C/C++
 - Cinder, C/C++, I have no clue about
-- Hashlink, Haxe/now can compile down to C!, contains SDL as an option
-- or might as well just use game engine, since they eixst?
+- LibGDX, Java? ew, but used to be very popular!
 
-many creative libraries seem to be made for the web-only (html5’s canvas, javascript, etc.). i’d personally stick to C/C++ stuff to ensure connecting to C/C++ libraries, and, cross-platoform capability.
+other things that might make interesting foundations:
+- Hashlink, Haxe, compiles to C, contains SDL as an option
+- MonoGame, Mono, maybe uses CppSharp library to glue SDL (C/C++) code
+- any simple Lua framework, since Lua embeds to C (C api) and is probably the fastest and most light-weight scripting language: Love2D, etc.
+
+many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.). i’d personally stick to C/C++ stuff to ensure connecting to C/C++ libraries and for cross-platoform capability.
