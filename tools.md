@@ -3,8 +3,8 @@ for a list of more standard game-making tools see the list of tools [todo: link]
 [awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list of creative coding tools, found on GitHub
 
 for the old core creative frameworks from the 2000s, i’d say:
-- OpenFrameworks, C/C++
-- Cinder, C/C++, I have no clue about
+- OpenFrameworks, C/C++, more friendly toward beginners
+- Cinder, C/C++, less friendly experts
 
 other things that might make interesting foundations:  
 the choice is really up to the maker’s preference for language, and it’s libraries and community. Lua and Haxe have deep game history. C# is the standard modern langauge. Java... uh... ... ???
@@ -13,4 +13,7 @@ the choice is really up to the maker’s preference for language, and it’s lib
 - any simple Lua framework, since Lua embeds to C (C api) and is probably the fastest and most light-weight scripting language: Love2D, etc.
 - LibGDX, Java with C/C++
 
-many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.). i’d personally stick to C/C++ stuff to ensure connecting to C/C++ libraries and for cross-platoform capability.
+many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.):  
+- Processing / p5.js / etc.
+
+i’d personally stick to C/C++ stuff to ensure connecting to C/C++ libraries and for cross-platoform capability.
