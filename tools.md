@@ -1,4 +1,4 @@
-for a list of more standard game-making tools see the list of tools [todo: link] on The Way of Fighting Games.
+for a list of more standard game-making tools see the list of tools on The Way of Fighting Games [todo: link].
 
 [awesome creative coding](https://github.com/terkelg/awesome-creative-coding#tools), an “awesome” list of creative coding tools, found on GitHub
 
