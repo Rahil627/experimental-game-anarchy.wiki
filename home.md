@@ -8,4 +8,4 @@ I believe that those lists of games will quickly transform into a map that shows
 
 It could also serve as an extension to the now abandoned Experimental Gameplay Project.., but remember: EGP covered just a small sub-set of video games; EGA includes all sorts of non-video games!
 
-[Fighting Game Anarchy](https://github.com/Rahil627/fighting-game-anarchy/wiki) is it’s brother community.
+[Fighting Game Anarchy](https://github.com/Rahil627/fighting-game-anarchy/wiki) is it’s stupid brother’s community.
