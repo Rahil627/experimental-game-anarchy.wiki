@@ -16,4 +16,4 @@ the choice is really up to the maker’s preference for language, and it’s lib
 many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.):  
 - Processing / p5.js / etc.
 
-i’d personally stick to C/C++ stuff to ensure connecting to C/C++ libraries and for cross-platoform capability.
+i’m not sure of the capability of these libraries. Most just seem to be visual sketching tools. i’d personally stick to C/C++ stuff to ensure connecting to C/C++ libraries and for cross-platoform capability.
