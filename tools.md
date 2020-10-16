@@ -18,6 +18,7 @@ Speed is too difficult to compare. I generally think: C > C++ > Lua > Haxe/HashL
 - Hashlink, Haxe, compiles to C, contains SDL as an optional library
 - MonoGame, Mono, maybe uses CppSharp library to glue SDL (C/C++) code?
 - any simple Lua framework, since Lua embeds to C (C api) and is probably still the fastest and most light-weight scripting language: Love2D, etc.
+- OpenFL, Haxe, Flash api with Haxe power, but maybe crippled by it’s desire to be compatible with Flash and Web and ... everything really
 
 many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.):  
 - Processing / p5.js / etc.
@@ -32,7 +33,7 @@ Otherwise... you know... you could just start with the core.. i mean... they use
 - - -
 
 https://eliasdaler.github.io/porting-to-sdl/, a writing about why a game maker ported from SFML to SDL, after 8 years of using SFML, the library that made game programming click for him/her
+  - also note how long he effing takes to make anything working at such a low level! Yikes!!
 
 didn’t make the cut:
 - Kha, Haxe, this just never caught on... no clue why though
-- OpenFL, Haxe, this... just seems too big of a project to maintain, even for the entire world of past flash programmers!
