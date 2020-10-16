@@ -7,9 +7,12 @@ for the old core creative frameworks from the 2000s, i’d say:
 - Cinder, C/C++, less friendly experts
 
 other things that might make interesting foundations:  
-the choice is really up to the maker’s preference for language, and it’s libraries and community. Lua and Haxe have deep game history. C# is the standard modern langauge. Java... uh... ... ???
-- Hashlink, Haxe, compiles to C, contains SDL as an option
-- MonoGame, Mono, maybe uses CppSharp library to glue SDL (C/C++) code
+the choice is really up to the maker’s preference for language, and it’s libraries and community. Lua has the deepest history with game making. Haxe also has a long history with game making. C# is the standard modern general language, but now with MonoGame and Unity it caught up quickly. Java... uh... ... ??? What?
+
+Most of these probably just rely on the SDL (C) library.
+
+- Hashlink, Haxe, compiles to C, contains SDL as an optional library
+- MonoGame, Mono, maybe uses CppSharp library to glue SDL (C/C++) code?
 - any simple Lua framework, since Lua embeds to C (C api) and is probably the fastest and most light-weight scripting language: Love2D, etc.
 - LibGDX, Java with C/C++
 
