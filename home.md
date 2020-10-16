@@ -7,6 +7,8 @@ The Way of Experimental Games (: An Experimental Game Anarchy: EGA) is a gatheri
 [The Way of Fighting Games](https://github.com/Rahil627/fighting-game-anarchy/wiki) is her stupid narrow-minded brother’s community. Ugh!
 
 - - -
+[todo: experimental games vs *all* art games]
+
 other:  
 I believe that those lists of games will quickly transform into a map that shows the directions games have gone throughout history, thus providing everyone a map of highly-likely locations of buried treasure: a map of fruitful areas to explore in the game medium.
 
