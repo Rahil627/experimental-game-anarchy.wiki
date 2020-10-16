@@ -4,13 +4,12 @@ for a list of more standard game-making tools see the list of tools on The Way o
 creative applications site?
 
 # core frameworks
-## old but gold
-as any indian will tell you  
-old core creative frameworks from the late 2000s, i’d say:
+## old
+but gold, as any indian will tell you. old core creative frameworks from the late 2000s:
 - OpenFrameworks, C/C++, more friendly toward beginners
 - Cinder, C/C++, less friendly experts
 
-## high-level, high-power
+## high-level foundations
 the choice is really up to the maker’s preference for language, and it’s libraries and community. Lua has the deepest history with game making. Haxe also has a long history with game making. C# is the standard modern general language, but now with MonoGame and Unity it caught up quickly. Java... uh... ... ??? What?
 
 Most of these probably just rely on the SDL (C) library.
@@ -22,17 +21,17 @@ Speed is too difficult to compare. I generally think: C > C++ > Lua > Haxe/HashL
 - LibGDX, Java with C/C++, for the Java/JVM world, maybe nicer with Kotlin now?, provides a 2D scene graph for 2D game-making, but that’s really it for game specific features
 - Kha, Haxe, this one never seemed to catch on...
 
-## high and higher!
-- Unity, the swiss army knife of game-making can be used for anything, right?
+## basic engines
+probably provides a scene graph along with structures for base entities and entity containers
 - OpenFL, Haxe, Flash api with Haxe power, maybe crippled by it’s desire to support every platform... i mean every platform!: web, flash, strange old phones?
 
-## get low, low, low ,loooooww
-Otherwise... you know... you could just start with the core.. i mean... they used to be considered high-level! If you do get down to this level, you have the power to choose whatever language you want!, including one that you’ve made!
+## low-level
+Otherwise... you know... you could just start with the core.. i mean... they used to be considered high-level...? If you do get down to this level, you get the power to choose whatever language you want!, including ones that you’ve made!
 - SDL
 - SFML
 - ...?
 
-# additional creative tools
+# creative tools
 see that awesome list for extra stuff. i’m just afraid that many creative libraries seem to be made to target the web (WebGL, html5’s canvas, javascript, etc.)  
 - Processing / p5.js / etc.
 - [todo: go through list]
