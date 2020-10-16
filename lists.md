@@ -101,10 +101,10 @@ these end up exploring non-verbal game communication, emergent gameplay, physics
 
 ## art games?
 Hmmm... what about art games? Games that express the maker’s emotions or mind? Do they explore the medium? Or are they just expressions, giving insight to someone else’s mind/culture/view...? Is the way they make the player feel emotional experimental? Or is it merely standard video game input, output (graphics, sounds)?
-- games made by people of a certain race, expressing how it feels to be that race, some of the cultural-focused exhibitions organized by Babycastles deeply overlap with race: [year of the pig](https://www.babycastles.com/master-calendar/year-of-the-pig)
-- games made by people of a certain culture, expressing how it feels to have that culture, some of the cultural-focused exhibitions organized by Babycastles contained artists whom live in their native land
-- games made by people of a certain race or culture (including religion), expressing how it feels to _be_ / live within a different culture, some of the cultural-focused exhibitions organized by Babycastles contained american-asians and american muslims
-- games made by people of a certain gender, expressing how it feels to be that gender, Anna Anthropy for transgender
+- games made by people of a certain race, *expressing how it feels to be that race*, some of the cultural-focused exhibitions organized by Babycastles deeply overlap with race. Nearly every art game expresses this because it’s just a part of who the person is.
+- games made by people of a certain culture, *expressing how it feels to have that culture*, some of the cultural-focused exhibitions organized by Babycastles contained artists whom live in their native land: [year of the pig](https://www.babycastles.com/master-calendar/year-of-the-pig)
+- games made by people of a certain race or culture (including religion) within another culture, expressing *how it feels to be / live within a different culture*, some of the cultural-focused exhibitions organized by Babycastles contained american-asians and american muslims
+- games made by people of a certain gender, *expressing how it feels to be that gender*: Anna Anthropy expressed transgender vibes
 
 ## serious games?
 what about serious games, where reality comes in: ethics? Are they considered experimental? Are the ways they express themselves exploring the game medium?
