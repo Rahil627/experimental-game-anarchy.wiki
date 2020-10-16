@@ -12,7 +12,6 @@ the choice is really up to the maker’s preference for language, and it’s lib
 Most of these probably just rely on the SDL (C) library.
 
 Speed would be hard to compare, but generally C > C++ > Lua > Haxe > CLI/JVM.
-
 - Hashlink, Haxe, compiles to C, contains SDL as an optional library
 - MonoGame, Mono, maybe uses CppSharp library to glue SDL (C/C++) code?
 - LibGDX, Java with C/C++
@@ -27,3 +26,6 @@ Otherwise... you know... you could just start at the core:
 - SDL
 - SFML
 - etc.
+- - -
+
+https://eliasdaler.github.io/porting-to-sdl/, a writing about why he/she ported from SFML to SDL, after 8 years of using SFML, the library that made game programming click for him/her
