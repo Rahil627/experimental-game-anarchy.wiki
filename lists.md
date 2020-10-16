@@ -71,8 +71,7 @@ imo, these are the most imaginative, creative (emergent gameplay), fun, and memo
 * -, -, tag and variants of it
 * -, -, manhunt and other survival neighborhood games
 * -, -, cops ‘n robbers and other team-based neighborhood games
-* -, -, Johann Sebastian Joust
-* -, -, other games by that Copenhagen crew?
+* -, -, Johann Sebastian Joust, and other games by that Copenhagen crew?
 * -, -, games by Kaho Abe?
 
 ## games that use digital technology (“new media”)
